@@ -1,0 +1,2 @@
+FEATURE_COLUMN = "Message"
+TARGET_COLUMN = "Label"

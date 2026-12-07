@@ -1,0 +1,13 @@
+.venv/
+.git/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+spamham.csv
+model_comparison.py
+eda.py
+save_model.py
+predict_message.py

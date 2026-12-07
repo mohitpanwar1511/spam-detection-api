@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+jinja2
+nltk
+python-dotenv
+pymongo
+boto3
+certifi
